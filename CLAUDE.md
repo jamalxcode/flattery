@@ -2,6 +2,10 @@
 
 This file guides Claude Code when working in this repository.
 
+## Scope (hard rule)
+
+This repository is used only for work on flattery.sala.company. If a session opens here for anything else (another app, site, tool or question), don't read, copy from, compare to, mention or build inside this repo. Do that work in its own repository or the scratchpad, and leave this one untouched. Shared snippets for other *.sala.company sites, such as GoatCounter, come from those sites' own repos, not from here.
+
 ## Overview
 
 Flattery (live at https://flattery.sala.company) is an "app store" of free software clones (reverse-engineered, reimagined, white-room, vibe-coded copies of paid apps). A scheduled Node pipeline finds candidates on X and Hacker News, has Claude Haiku triage them and read the replies, confirms usage on GitHub, scores and rates them (Loved, Proven, Hyped, Mixed, New, Didn't catch on, Don't touch), and publishes a JSON catalog. The site is static vanilla HTML/CSS/JS rendered from that catalog; generated pages (`app/<slug>/` with `p/<code>/` redirects, `alternatives/`, `category/`, rating and system landing pages, `stats/`, sitemap, RSS) are written at deploy time, not committed. Fully automated: nobody reviews listings by hand.
